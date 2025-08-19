@@ -1,0 +1,9 @@
+[package]
+name = "wireframe-bin"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = "0.12.0"
+bevy_prototype_debug_lines = "0.12.0"
+
